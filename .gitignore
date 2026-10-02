@@ -1,0 +1,25 @@
+# Secrets (kept in Backups\Tande (Kreyol)\local-only)
+.env
+.env.*
+!.env.example
+
+# Family voice recordings and reference transcripts: private, never commit
+bench/clips/
+*.wav
+*.m4a
+*.mp3
+
+# Build output
+node_modules/
+dist/
+*.ehpk
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
