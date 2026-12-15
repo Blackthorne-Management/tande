@@ -9,8 +9,9 @@ Every Claude session reads this first, on the computer or in the cloud (claude.a
 - They usually work from their phone, so keep answers short and easy to scan.
 
 ## Status
+- **On hold (since December 2026).** The owner has put Tande on the back burner. Nothing is needed from them right now, so don't ask for clips, keys or decisions, and don't bring up open questions, unless they restart the project.
 - **Current phase:** 0 (setup). No app or backend code exists yet.
-- **Next:** Phase 1, the speech-to-text benchmark. It is waiting on the owner's recorded family clips and API keys.
+- **When it resumes:** Phase 1, the speech-to-text benchmark. It will need recorded family clips and API keys from the owner at that point.
 - Update this section at the end of each phase.
 
 ## Where things live
@@ -96,7 +97,7 @@ A cloud session has no `.env`, no family clips, no Even Hub simulator, no QR dev
 - **everything-evenhub skills:** if they aren't installed in the cloud session, don't guess SDK calls. Leave SDK-dependent work for a computer session, or check the published SDK docs.
 - Write scratch files outside the repo (for example `/tmp`), never in the project folder.
 
-## Open questions (mention briefly at wrap-up, don't nag)
+## Open questions (mention briefly at wrap-up, don't nag; skip them while the project is on hold)
 - **The G2 mic may not pick up other people's voices well.** Test this with real family speech early.
 - **Should the app skip the owner's own voice?** Not decided yet.
 - **Backend host and auth token method:** not decided yet. A simple secret per device is the likely choice for private use.
